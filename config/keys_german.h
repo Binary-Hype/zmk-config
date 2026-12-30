@@ -37,7 +37,7 @@
 #define ZMK_GERMAN_KEYCODES_VERSION_PATCH 1
 
 // Aliases - Basic keys (German layout)
-#define DE_CIRC GRAVE   // ^ (dead)
+#define DE_CIRC NON_US_BSLH   // ^ (dead)
 #define DE_1    N1      // 1
 #define DE_2    N2      // 2
 #define DE_3    N3      // 3
@@ -74,7 +74,7 @@
 #define DE_ODIA SEMI    // Ö
 #define DE_ADIA SQT     // Ä
 #define DE_HASH NON_US_HASH // #
-#define DE_LABK NON_US_BSLH // <
+#define DE_LABK GRAVE // <
 #define DE_Y    Z       // Y (German Y is on English Z position)
 #define DE_X    X       // X
 #define DE_C    C       // C
